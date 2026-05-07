@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: kind-rosalind-280a1820fc-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: kind-rosalind-280a1820fc
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
